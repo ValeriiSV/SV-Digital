@@ -31,7 +31,7 @@ Cloudflare va publica site-ul și va genera automat o adresă `pages.dev`. Fieca
 
 ## Înainte de lansare
 
-- Înlocuiește `hello@svdigital.md` și linkul Telegram din `index.html` cu datele reale.
+- Datele de contact publice sunt `valerkasvetlicenco@icloud.com` și Telegram `+373 69 883 611`.
 - Formularul generează un email folosind aplicația implicită a vizitatorului. Pentru trimitere directă din pagină, conectează un serviciu de formulare precum Formspree sau Cloudflare Pages Functions.
 - Actualizează textele, demo-urile și datele de contact după nevoie.
 
@@ -42,4 +42,3 @@ Cloudflare va publica site-ul și va genera automat o adresă `pages.dev`. Fieca
 - `script.js` — meniu mobil, formular, modale și animații
 - `_headers` — setări de securitate și cache pentru Cloudflare Pages
 - `robots.txt` — reguli pentru motoarele de căutare
-

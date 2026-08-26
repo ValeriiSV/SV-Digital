@@ -65,7 +65,7 @@ form.addEventListener('submit', event => {
   const body = encodeURIComponent(`Nume: ${data.get('name')}\nEmail: ${data.get('email')}\nTelefon: ${data.get('phone') || '—'}\nInteres: ${data.get('package')}\n\nDespre proiect:\n${data.get('message')}`);
   formStatus.textContent = 'Se deschide aplicația ta de email…';
   formStatus.classList.add('success');
-  window.location.href = `mailto:hello@svdigital.md?subject=${subject}&body=${body}`;
+  window.location.href = `mailto:valerkasvetlicenco@icloud.com?subject=${subject}&body=${body}`;
 });
 
 const observer = new IntersectionObserver(entries => {
